@@ -1,12 +1,23 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, User, ArrowRight, Camera, Palette, Shield } from "lucide-react";
+import { ArrowLeft, Calendar, User, ArrowRight, Camera, Palette, Shield, Smartphone } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Blog = () => {
   const blogPosts = [
     {
       id: 1,
+      title: "Mobile Photography Trends 2025: The Future of Phone Camera Editing",
+      excerpt: "Explore the cutting-edge mobile photography trends shaping 2025, from AI-powered editing to computational photography and the revolutionary rise of browser-based photo editing tools.",
+      author: "Sarah Chen",
+      date: "January 2, 2025",
+      readTime: "12 min read",
+      category: "Mobile Photography",
+      icon: <Smartphone className="h-4 w-4" />,
+      slug: "mobile-photography-trends-2025"
+    },
+    {
+      id: 2,
       title: "The Art of Duotone Photography: A Complete Guide",
       excerpt: "Discover the history, techniques, and creative possibilities of duotone effects in photography. Learn how pink and green color combinations can transform your images.",
       author: "Sarah Chen",
@@ -17,7 +28,7 @@ const Blog = () => {
       slug: "art-of-duotone-photography-guide"
     },
     {
-      id: 2,
+      id: 3,
       title: "Privacy-First Photo Editing: Why Browser-Based Tools Matter",
       excerpt: "Understanding the importance of local photo processing and how browser-based editors protect your privacy while delivering professional results.",
       author: "Mike Rodriguez",
@@ -28,7 +39,7 @@ const Blog = () => {
       slug: "privacy-first-photo-editing-browser-tools"
     },
     {
-      id: 3,
+      id: 4,
       title: "Color Theory in Digital Art: Pink and Green Combinations",
       excerpt: "Explore the psychology and visual impact of pink and green color schemes in digital art and photography. Tips for creating stunning contrast.",
       author: "Emma Thompson",
@@ -70,9 +81,11 @@ const Blog = () => {
               <span className="text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded">FEATURED</span>
             </div>
             <article>
-              <h2 className="text-2xl font-bold mb-3 hover:text-primary transition-colors cursor-pointer">
-                {blogPosts[0].title}
-              </h2>
+              <Link to={`/blog/${blogPosts[0].slug}`}>
+                <h2 className="text-2xl font-bold mb-3 hover:text-primary transition-colors cursor-pointer">
+                  {blogPosts[0].title}
+                </h2>
+              </Link>
               <p className="text-muted-foreground mb-4">{blogPosts[0].excerpt}</p>
               <div className="flex items-center justify-between">
                 <div className="flex items-center space-x-4 text-sm text-muted-foreground">
@@ -87,8 +100,10 @@ const Blog = () => {
                   <span>•</span>
                   <span>{blogPosts[0].readTime}</span>
                 </div>
-                <Button variant="ghost" size="sm">
-                  Read More <ArrowRight className="ml-2 h-4 w-4" />
+                <Button variant="ghost" size="sm" asChild>
+                  <Link to={`/blog/${blogPosts[0].slug}`}>
+                    Read More <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
                 </Button>
               </div>
             </article>
@@ -103,9 +118,11 @@ const Blog = () => {
                     <div className="text-primary">{post.icon}</div>
                     <span className="text-xs font-semibold text-primary">{post.category.toUpperCase()}</span>
                   </div>
-                  <h3 className="text-lg font-bold mb-3 hover:text-primary transition-colors cursor-pointer line-clamp-2">
-                    {post.title}
-                  </h3>
+                  <Link to={`/blog/${post.slug}`}>
+                    <h3 className="text-lg font-bold mb-3 hover:text-primary transition-colors cursor-pointer line-clamp-2">
+                      {post.title}
+                    </h3>
+                  </Link>
                   <p className="text-sm text-muted-foreground mb-4 line-clamp-3">{post.excerpt}</p>
                   <div className="space-y-3">
                     <div className="flex items-center space-x-3 text-xs text-muted-foreground">
@@ -120,8 +137,10 @@ const Blog = () => {
                     </div>
                     <div className="flex items-center justify-between">
                       <span className="text-xs text-muted-foreground">{post.readTime}</span>
-                      <Button variant="ghost" size="sm">
-                        Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <Button variant="ghost" size="sm" asChild>
+                        <Link to={`/blog/${post.slug}`}>
+                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                        </Link>
                       </Button>
                     </div>
                   </div>

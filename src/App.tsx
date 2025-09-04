@@ -12,6 +12,7 @@ import Blog from "./pages/Blog";
 import ArticleDuotoneGuide from "./pages/ArticleDuotoneGuide";
 import ArticlePrivacyFirst from "./pages/ArticlePrivacyFirst";
 import ArticleColorTheory from "./pages/ArticleColorTheory";
+import ArticleMobilePhotoTrends from "./pages/ArticleMobilePhotoTrends";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -32,6 +33,7 @@ const App = () => (
           <Route path="/blog/art-of-duotone-photography-guide" element={<ArticleDuotoneGuide />} />
           <Route path="/blog/privacy-first-photo-editing-browser-tools" element={<ArticlePrivacyFirst />} />
           <Route path="/blog/color-theory-pink-green-digital-art" element={<ArticleColorTheory />} />
+          <Route path="/blog/mobile-photography-trends-2025" element={<ArticleMobilePhotoTrends />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
