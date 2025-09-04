@@ -7,6 +7,17 @@ const Blog = () => {
   const blogPosts = [
     {
       id: 1,
+      title: "Social Media Photo Editing Trends: What's Driving Engagement in 2025",
+      excerpt: "Discover the viral photo editing trends that are dominating social media platforms in 2025, from AI-powered aesthetic filters to platform-specific optimization strategies that guarantee maximum engagement.",
+      author: "Alex Morgan",
+      date: "January 5, 2025",
+      readTime: "11 min read",
+      category: "Social Media",
+      icon: <Instagram className="h-4 w-4" />,
+      slug: "social-media-photo-editing-trends-2025"
+    },
+    {
+      id: 2,
       title: "Mobile Photography Trends 2025: The Future of Phone Camera Editing",
       excerpt: "Explore the cutting-edge mobile photography trends shaping 2025, from AI-powered editing to computational photography and the revolutionary rise of browser-based photo editing tools.",
       author: "Sarah Chen",
@@ -17,7 +28,7 @@ const Blog = () => {
       slug: "mobile-photography-trends-2025"
     },
     {
-      id: 2,
+      id: 3,
       title: "The Art of Duotone Photography: A Complete Guide",
       excerpt: "Discover the history, techniques, and creative possibilities of duotone effects in photography. Learn how pink and green color combinations can transform your images.",
       author: "Sarah Chen",
@@ -28,7 +39,7 @@ const Blog = () => {
       slug: "art-of-duotone-photography-guide"
     },
     {
-      id: 3,
+      id: 4,
       title: "Privacy-First Photo Editing: Why Browser-Based Tools Matter",
       excerpt: "Understanding the importance of local photo processing and how browser-based editors protect your privacy while delivering professional results.",
       author: "Mike Rodriguez",
@@ -39,7 +50,7 @@ const Blog = () => {
       slug: "privacy-first-photo-editing-browser-tools"
     },
     {
-      id: 4,
+      id: 5,
       title: "Color Theory in Digital Art: Pink and Green Combinations",
       excerpt: "Explore the psychology and visual impact of pink and green color schemes in digital art and photography. Tips for creating stunning contrast.",
       author: "Emma Thompson",
