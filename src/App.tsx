@@ -14,6 +14,7 @@ import ArticlePrivacyFirst from "./pages/ArticlePrivacyFirst";
 import ArticleColorTheory from "./pages/ArticleColorTheory";
 import ArticleMobilePhotoTrends from "./pages/ArticleMobilePhotoTrends";
 import ArticleSocialMediaEditing from "./pages/ArticleSocialMediaEditing";
+import ArticleAccessibleEditing from "./pages/ArticleAccessibleEditing";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -36,6 +37,7 @@ const App = () => (
           <Route path="/blog/color-theory-pink-green-digital-art" element={<ArticleColorTheory />} />
           <Route path="/blog/mobile-photography-trends-2025" element={<ArticleMobilePhotoTrends />} />
           <Route path="/blog/social-media-photo-editing-trends-2025" element={<ArticleSocialMediaEditing />} />
+          <Route path="/blog/accessible-photo-editing-inclusive-design" element={<ArticleAccessibleEditing />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
