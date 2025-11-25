@@ -292,6 +292,9 @@ const Privacy = () => {
           <p className="text-sm text-muted-foreground">
             This privacy policy is effective as of January 1, 2025, and applies to all users of Brave Pink Generator.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

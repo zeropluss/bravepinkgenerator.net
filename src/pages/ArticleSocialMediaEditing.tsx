@@ -651,6 +651,9 @@ const ArticleSocialMediaEditing = () => {
           <p className="text-sm text-muted-foreground">
             © 2025 Brave Pink Generator. All rights reserved. Privacy-first photo editing.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

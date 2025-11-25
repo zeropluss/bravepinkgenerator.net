@@ -285,6 +285,9 @@ const Terms = () => {
           <p className="text-sm text-muted-foreground">
             By using Brave Pink Generator, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

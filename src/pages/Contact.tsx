@@ -209,6 +209,9 @@ const Contact = () => {
           <p className="text-sm text-muted-foreground">
             We typically respond to messages within 24-48 hours during business days.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>
